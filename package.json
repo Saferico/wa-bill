@@ -1,0 +1,52 @@
+{
+  "name": "wa-bill",
+  "version": "0.1.0",
+  "description": "Explain a WhatsApp Cloud API bill line by line: per-message rates by category and country, the 1,000 free service messages, ad windows, and what to change next month.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Saferico/wa-bill.git"
+  },
+  "homepage": "https://github.com/Saferico/wa-bill#readme",
+  "bugs": {
+    "url": "https://github.com/Saferico/wa-bill/issues"
+  },
+  "keywords": [
+    "whatsapp",
+    "whatsapp-cloud-api",
+    "whatsapp-business-api",
+    "whatsapp-pricing",
+    "meta",
+    "pricing",
+    "billing",
+    "cost",
+    "invoice",
+    "per-message-pricing",
+    "conversation-pricing",
+    "marketing-messages",
+    "utility-templates",
+    "service-messages",
+    "cli",
+    "cost-optimization"
+  ],
+  "license": "MIT",
+  "author": "Talkixa",
+  "type": "module",
+  "bin": {
+    "wa-bill": "bin/wa-bill.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "data",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "start": "node bin/wa-bill.js"
+  }
+}

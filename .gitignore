@@ -1,0 +1,5 @@
+node_modules/
+*.tgz
+*.log
+*.cast
+.DS_Store

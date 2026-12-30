@@ -1,0 +1,905 @@
+{
+  "$comment": "USD per delivered message on the WhatsApp Business Platform. Edit this file when Meta publishes a new card. Source: https://developers.facebook.com/docs/whatsapp/pricing",
+  "meta": {
+    "currency": "USD",
+    "effectiveFrom": "2026-10-01",
+    "rateCard": "Meta USD list rates, effective 1 October 2026",
+    "source": "https://developers.facebook.com/docs/whatsapp/pricing",
+    "interactiveRates": "https://business.whatsapp.com/products/platform-pricing",
+    "verifiedAt": "2026-12-30",
+    "note": "Meta may change rates on the 1st of any quarter. Check the current card before you rely on these numbers.",
+    "nextCard": {
+      "effectiveFrom": "2027-01-01",
+      "affects": "India, Indonesia and Colombia only. No change for Egypt, Saudi Arabia or the UAE."
+    }
+  },
+  "rules": {
+    "serviceFreeTierPerMonth": 1000,
+    "serviceChargedFrom": "2026-10-01",
+    "utilityInCswChargedFrom": "2026-10-01",
+    "fepWindowDays": 7,
+    "cswHours": 24
+  },
+  "categories": [
+    "marketing",
+    "utility",
+    "authentication",
+    "service"
+  ],
+  "markets": {
+    "Argentina": {
+      "countries": [
+        "AR"
+      ],
+      "callingCodes": [
+        "54"
+      ],
+      "rates": {
+        "marketing": 0.0618,
+        "utility": 0.026,
+        "authentication": 0.026,
+        "service": 0.026
+      }
+    },
+    "Bangladesh": {
+      "countries": [
+        "BD"
+      ],
+      "callingCodes": [
+        "880"
+      ],
+      "rates": {
+        "marketing": 0.0732,
+        "utility": 0.0037,
+        "authentication": 0.0037,
+        "service": 0.0037
+      },
+      "authInternational": 0.096
+    },
+    "Brazil": {
+      "countries": [
+        "BR"
+      ],
+      "callingCodes": [
+        "55"
+      ],
+      "rates": {
+        "marketing": 0.0625,
+        "utility": 0.0068,
+        "authentication": 0.0068,
+        "service": 0.0068
+      }
+    },
+    "Chile": {
+      "countries": [
+        "CL"
+      ],
+      "callingCodes": [
+        "56"
+      ],
+      "rates": {
+        "marketing": 0.0889,
+        "utility": 0.02,
+        "authentication": 0.02,
+        "service": 0.02
+      }
+    },
+    "Colombia": {
+      "countries": [
+        "CO"
+      ],
+      "callingCodes": [
+        "57"
+      ],
+      "rates": {
+        "marketing": 0.0125,
+        "utility": 0.0008,
+        "authentication": 0.0008,
+        "service": 0.0008
+      }
+    },
+    "Egypt": {
+      "countries": [
+        "EG"
+      ],
+      "callingCodes": [
+        "20"
+      ],
+      "rates": {
+        "marketing": 0.0644,
+        "utility": 0.0036,
+        "authentication": 0.0036,
+        "service": 0.0036
+      },
+      "authInternational": 0.065
+    },
+    "France": {
+      "countries": [
+        "FR"
+      ],
+      "callingCodes": [
+        "33"
+      ],
+      "rates": {
+        "marketing": 0.0859,
+        "utility": 0.03,
+        "authentication": 0.03,
+        "service": 0.03
+      }
+    },
+    "Germany": {
+      "countries": [
+        "DE"
+      ],
+      "callingCodes": [
+        "49"
+      ],
+      "rates": {
+        "marketing": 0.1365,
+        "utility": 0.055,
+        "authentication": 0.055,
+        "service": 0.055
+      }
+    },
+    "Hong Kong": {
+      "countries": [
+        "HK"
+      ],
+      "callingCodes": [
+        "852"
+      ],
+      "rates": {
+        "marketing": 0.0732,
+        "utility": 0.026,
+        "authentication": 0.026,
+        "service": 0.026
+      }
+    },
+    "Hungary": {
+      "countries": [
+        "HU"
+      ],
+      "callingCodes": [
+        "36"
+      ],
+      "rates": {
+        "marketing": 0.086,
+        "utility": 0.035,
+        "authentication": 0.035,
+        "service": 0.035
+      }
+    },
+    "India": {
+      "countries": [
+        "IN"
+      ],
+      "callingCodes": [
+        "91"
+      ],
+      "rates": {
+        "marketing": 0.0118,
+        "utility": 0.0014,
+        "authentication": 0.0014,
+        "service": 0.0014
+      },
+      "authInternational": 0.0304
+    },
+    "Indonesia": {
+      "countries": [
+        "ID"
+      ],
+      "callingCodes": [
+        "62"
+      ],
+      "rates": {
+        "marketing": 0.0411,
+        "utility": 0.025,
+        "authentication": 0.025,
+        "service": 0.025
+      },
+      "authInternational": 0.136
+    },
+    "Iraq": {
+      "countries": [
+        "IQ"
+      ],
+      "callingCodes": [
+        "964"
+      ],
+      "rates": {
+        "marketing": 0.0341,
+        "utility": 0.0079,
+        "authentication": 0.0079,
+        "service": 0.0079
+      },
+      "authInternational": 0.128
+    },
+    "Israel": {
+      "countries": [
+        "IL"
+      ],
+      "callingCodes": [
+        "972"
+      ],
+      "rates": {
+        "marketing": 0.0353,
+        "utility": 0.0053,
+        "authentication": 0.0053,
+        "service": 0.0053
+      }
+    },
+    "Italy": {
+      "countries": [
+        "IT"
+      ],
+      "callingCodes": [
+        "39"
+      ],
+      "rates": {
+        "marketing": 0.0795,
+        "utility": 0.03,
+        "authentication": 0.03,
+        "service": 0.03
+      }
+    },
+    "Kazakhstan": {
+      "countries": [
+        "KZ"
+      ],
+      "callingCodes": [
+        "76",
+        "77"
+      ],
+      "rates": {
+        "marketing": 0.0604,
+        "utility": 0.018,
+        "authentication": 0.018,
+        "service": 0.018
+      },
+      "authInternational": 0.16
+    },
+    "Kuwait": {
+      "countries": [
+        "KW"
+      ],
+      "callingCodes": [
+        "965"
+      ],
+      "rates": {
+        "marketing": 0.0792,
+        "utility": 0.044,
+        "authentication": 0.044,
+        "service": 0.044
+      },
+      "authInternational": 0.12
+    },
+    "Malaysia": {
+      "countries": [
+        "MY"
+      ],
+      "callingCodes": [
+        "60"
+      ],
+      "rates": {
+        "marketing": 0.086,
+        "utility": 0.014,
+        "authentication": 0.014,
+        "service": 0.014
+      },
+      "authInternational": 0.0418
+    },
+    "Mexico": {
+      "countries": [
+        "MX"
+      ],
+      "callingCodes": [
+        "52"
+      ],
+      "rates": {
+        "marketing": 0.0397,
+        "utility": 0.0085,
+        "authentication": 0.0085,
+        "service": 0.0085
+      }
+    },
+    "Morocco": {
+      "countries": [
+        "MA"
+      ],
+      "callingCodes": [
+        "212"
+      ],
+      "rates": {
+        "marketing": 0.0414,
+        "utility": 0.023,
+        "authentication": 0.023,
+        "service": 0.023
+      },
+      "authInternational": 0.0811
+    },
+    "Nepal": {
+      "countries": [
+        "NP"
+      ],
+      "callingCodes": [
+        "977"
+      ],
+      "rates": {
+        "marketing": 0.0732,
+        "utility": 0.0034,
+        "authentication": 0.0034,
+        "service": 0.0034
+      },
+      "authInternational": 0.112
+    },
+    "Netherlands": {
+      "countries": [
+        "NL"
+      ],
+      "callingCodes": [
+        "31"
+      ],
+      "rates": {
+        "marketing": 0.1597,
+        "utility": 0.05,
+        "authentication": 0.05,
+        "service": 0.05
+      }
+    },
+    "Nigeria": {
+      "countries": [
+        "NG"
+      ],
+      "callingCodes": [
+        "234"
+      ],
+      "rates": {
+        "marketing": 0.0516,
+        "utility": 0.0067,
+        "authentication": 0.0067,
+        "service": 0.0067
+      },
+      "authInternational": 0.075
+    },
+    "North America": {
+      "countries": [
+        "CA",
+        "US"
+      ],
+      "callingCodes": [
+        "1"
+      ],
+      "rates": {
+        "marketing": 0.025,
+        "utility": 0.0034,
+        "authentication": 0.0034,
+        "service": 0.0034
+      }
+    },
+    "Oman": {
+      "countries": [
+        "OM"
+      ],
+      "callingCodes": [
+        "968"
+      ],
+      "rates": {
+        "marketing": 0.0341,
+        "utility": 0.0247,
+        "authentication": 0.0247,
+        "service": 0.0247
+      },
+      "authInternational": 0.06
+    },
+    "Pakistan": {
+      "countries": [
+        "PK"
+      ],
+      "callingCodes": [
+        "92"
+      ],
+      "rates": {
+        "marketing": 0.0473,
+        "utility": 0.015,
+        "authentication": 0.015,
+        "service": 0.015
+      },
+      "authInternational": 0.075
+    },
+    "Peru": {
+      "countries": [
+        "PE"
+      ],
+      "callingCodes": [
+        "51"
+      ],
+      "rates": {
+        "marketing": 0.0703,
+        "utility": 0.03,
+        "authentication": 0.03,
+        "service": 0.03
+      }
+    },
+    "Poland": {
+      "countries": [
+        "PL"
+      ],
+      "callingCodes": [
+        "48"
+      ],
+      "rates": {
+        "marketing": 0.0366,
+        "utility": 0.0122,
+        "authentication": 0.0122,
+        "service": 0.0122
+      }
+    },
+    "Qatar": {
+      "countries": [
+        "QA"
+      ],
+      "callingCodes": [
+        "974"
+      ],
+      "rates": {
+        "marketing": 0.0341,
+        "utility": 0.012,
+        "authentication": 0.012,
+        "service": 0.012
+      }
+    },
+    "Rest of Africa": {
+      "countries": [
+        "AO",
+        "BF",
+        "BI",
+        "BJ",
+        "BW",
+        "CG",
+        "CI",
+        "CM",
+        "DZ",
+        "ER",
+        "ET",
+        "GA",
+        "GH",
+        "GM",
+        "GW",
+        "KE",
+        "LR",
+        "LS",
+        "LY",
+        "MG",
+        "ML",
+        "MR",
+        "MW",
+        "MZ",
+        "NA",
+        "NE",
+        "RW",
+        "SD",
+        "SL",
+        "SN",
+        "SO",
+        "SS",
+        "SZ",
+        "TD",
+        "TG",
+        "TN",
+        "TZ",
+        "UG",
+        "ZM",
+        "ZW"
+      ],
+      "callingCodes": [
+        "211",
+        "213",
+        "216",
+        "218",
+        "220",
+        "221",
+        "222",
+        "223",
+        "225",
+        "226",
+        "227",
+        "228",
+        "229",
+        "231",
+        "232",
+        "233",
+        "235",
+        "237",
+        "241",
+        "242",
+        "244",
+        "245",
+        "249",
+        "250",
+        "251",
+        "252",
+        "254",
+        "255",
+        "256",
+        "257",
+        "258",
+        "260",
+        "261",
+        "263",
+        "264",
+        "265",
+        "266",
+        "267",
+        "268",
+        "291"
+      ],
+      "rates": {
+        "marketing": 0.0225,
+        "utility": 0.004,
+        "authentication": 0.004,
+        "service": 0.004
+      }
+    },
+    "Rest of Asia Pacific": {
+      "countries": [
+        "AF",
+        "AU",
+        "CN",
+        "JP",
+        "KH",
+        "LA",
+        "MN",
+        "NZ",
+        "PG",
+        "PH",
+        "TH",
+        "TJ",
+        "TM",
+        "TW",
+        "UZ",
+        "VN"
+      ],
+      "callingCodes": [
+        "61",
+        "63",
+        "64",
+        "66",
+        "81",
+        "84",
+        "86",
+        "93",
+        "675",
+        "855",
+        "856",
+        "886",
+        "976",
+        "992",
+        "993",
+        "998"
+      ],
+      "rates": {
+        "marketing": 0.0842,
+        "utility": 0.0113,
+        "authentication": 0.0113,
+        "service": 0.0113
+      }
+    },
+    "Rest of Central & Eastern Europe": {
+      "countries": [
+        "AL",
+        "AM",
+        "AZ",
+        "BG",
+        "BY",
+        "CZ",
+        "GE",
+        "GR",
+        "HR",
+        "LT",
+        "LV",
+        "MD",
+        "MK",
+        "RS",
+        "SI",
+        "SK"
+      ],
+      "callingCodes": [
+        "30",
+        "355",
+        "359",
+        "370",
+        "371",
+        "373",
+        "374",
+        "375",
+        "381",
+        "385",
+        "386",
+        "389",
+        "420",
+        "421",
+        "994",
+        "995"
+      ],
+      "rates": {
+        "marketing": 0.086,
+        "utility": 0.0212,
+        "authentication": 0.0212,
+        "service": 0.0212
+      }
+    },
+    "Rest of Latin America": {
+      "countries": [
+        "BO",
+        "CR",
+        "DO",
+        "EC",
+        "GT",
+        "HN",
+        "HT",
+        "JM",
+        "NI",
+        "PA",
+        "PR",
+        "PY",
+        "SV",
+        "UY",
+        "VE"
+      ],
+      "callingCodes": [
+        "58",
+        "502",
+        "503",
+        "504",
+        "505",
+        "506",
+        "507",
+        "509",
+        "591",
+        "593",
+        "595",
+        "598",
+        "1658",
+        "1787",
+        "1809",
+        "1829",
+        "1849",
+        "1876",
+        "1939"
+      ],
+      "rates": {
+        "marketing": 0.074,
+        "utility": 0.0113,
+        "authentication": 0.0113,
+        "service": 0.0113
+      }
+    },
+    "Rest of Middle East": {
+      "countries": [
+        "BH",
+        "JO",
+        "LB",
+        "YE"
+      ],
+      "callingCodes": [
+        "961",
+        "962",
+        "967",
+        "973"
+      ],
+      "rates": {
+        "marketing": 0.0392,
+        "utility": 0.0091,
+        "authentication": 0.0091,
+        "service": 0.0091
+      }
+    },
+    "Rest of Western Europe": {
+      "countries": [
+        "AT",
+        "BE",
+        "CH",
+        "DK",
+        "FI",
+        "IE",
+        "NO",
+        "PT",
+        "SE"
+      ],
+      "callingCodes": [
+        "32",
+        "41",
+        "43",
+        "45",
+        "46",
+        "47",
+        "351",
+        "353",
+        "358"
+      ],
+      "rates": {
+        "marketing": 0.0592,
+        "utility": 0.0171,
+        "authentication": 0.0171,
+        "service": 0.0171
+      }
+    },
+    "Romania": {
+      "countries": [
+        "RO"
+      ],
+      "callingCodes": [
+        "40"
+      ],
+      "rates": {
+        "marketing": 0.086,
+        "utility": 0.029,
+        "authentication": 0.029,
+        "service": 0.029
+      }
+    },
+    "Russia": {
+      "countries": [
+        "RU"
+      ],
+      "callingCodes": [
+        "7",
+        "70",
+        "71",
+        "72",
+        "73",
+        "74",
+        "75",
+        "78",
+        "79"
+      ],
+      "rates": {
+        "marketing": 0.0802,
+        "utility": 0.04,
+        "authentication": 0.04,
+        "service": 0.04
+      }
+    },
+    "Saudi Arabia": {
+      "countries": [
+        "SA"
+      ],
+      "callingCodes": [
+        "966"
+      ],
+      "rates": {
+        "marketing": 0.0576,
+        "utility": 0.0107,
+        "authentication": 0.0107,
+        "service": 0.0107
+      },
+      "authInternational": 0.0598
+    },
+    "Singapore": {
+      "countries": [
+        "SG"
+      ],
+      "callingCodes": [
+        "65"
+      ],
+      "rates": {
+        "marketing": 0.0732,
+        "utility": 0.016,
+        "authentication": 0.016,
+        "service": 0.016
+      }
+    },
+    "South Africa": {
+      "countries": [
+        "ZA"
+      ],
+      "callingCodes": [
+        "27"
+      ],
+      "rates": {
+        "marketing": 0.0379,
+        "utility": 0.0095,
+        "authentication": 0.0095,
+        "service": 0.0095
+      },
+      "authInternational": 0.02
+    },
+    "Spain": {
+      "countries": [
+        "ES"
+      ],
+      "callingCodes": [
+        "34"
+      ],
+      "rates": {
+        "marketing": 0.0707,
+        "utility": 0.02,
+        "authentication": 0.02,
+        "service": 0.02
+      }
+    },
+    "Sri Lanka": {
+      "countries": [
+        "LK"
+      ],
+      "callingCodes": [
+        "94"
+      ],
+      "rates": {
+        "marketing": 0.0732,
+        "utility": 0.002,
+        "authentication": 0.002,
+        "service": 0.002
+      },
+      "authInternational": 0.144
+    },
+    "Turkey": {
+      "countries": [
+        "TR"
+      ],
+      "callingCodes": [
+        "90"
+      ],
+      "rates": {
+        "marketing": 0.0109,
+        "utility": 0.0009,
+        "authentication": 0.0009,
+        "service": 0.0009
+      }
+    },
+    "Ukraine": {
+      "countries": [
+        "UA"
+      ],
+      "callingCodes": [
+        "380"
+      ],
+      "rates": {
+        "marketing": 0.086,
+        "utility": 0.0298,
+        "authentication": 0.0298,
+        "service": 0.0298
+      },
+      "authInternational": 0.0746
+    },
+    "United Arab Emirates": {
+      "countries": [
+        "AE"
+      ],
+      "callingCodes": [
+        "971"
+      ],
+      "rates": {
+        "marketing": 0.0576,
+        "utility": 0.0157,
+        "authentication": 0.0157,
+        "service": 0.0157
+      },
+      "authInternational": 0.051
+    },
+    "United Kingdom": {
+      "countries": [
+        "GB"
+      ],
+      "callingCodes": [
+        "44"
+      ],
+      "rates": {
+        "marketing": 0.0635,
+        "utility": 0.022,
+        "authentication": 0.022,
+        "service": 0.022
+      }
+    },
+    "Other": {
+      "countries": [],
+      "callingCodes": [],
+      "rates": {
+        "marketing": 0.0604,
+        "utility": 0.0077,
+        "authentication": 0.0077,
+        "service": 0.0077
+      }
+    }
+  }
+}

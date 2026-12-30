@@ -1,0 +1,16 @@
+month,category,market,count,template,business_phone,pricing_type,direction
+2026-10,marketing,EG,18400,promo_black_friday,+201000000001,regular,out
+2026-10,marketing,EG,4200,order_dispatched,+201000000001,regular,out
+2026-10,marketing,EG,1800,cart_reminder,+201000000001,regular,out
+2026-10,marketing,SA,3100,promo_black_friday,+201000000001,regular,out
+2026-10,marketing,AE,1250,promo_black_friday,+201000000001,regular,out
+2026-10,utility,EG,6300,order_confirmed,+201000000001,regular,out
+2026-10,utility,EG,2400,shipping_update,+201000000001,regular,out
+2026-10,utility,SA,1100,order_confirmed,+201000000001,regular,out
+2026-10,utility,AE,500,order_confirmed,+201000000001,regular,out
+2026-10,authentication,EG,5800,otp_login,+201000000001,regular,out
+2026-10,authentication,SA,900,otp_login,+201000000001,regular,out
+2026-10,service,EG,4250,,+201000000001,regular,out
+2026-10,,EG,52000,,+201000000001,,in
+2026-10,,SA,6200,,+201000000001,,in
+2026-10,,AE,3280,,+201000000001,,in
