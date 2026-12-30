@@ -130,6 +130,7 @@ function inboundEvent(message, meta, businessPhone) {
     from: normalizePhone(message.from ?? message.wa_id ?? message.sender),
     status: 'received',
     referral: Boolean(message.referral) || message.origin === 'referral_conversion',
+    referralSource: message.referral?.source_type ?? message.referral_source ?? null,
     origin: message.origin ?? message.conversation_origin ?? null,
     count: 1,
     source: 'webhook',
@@ -184,7 +185,8 @@ const HEADER_ALIASES = {
   origin: ['origin', 'conversationorigin', 'referral'],
   count: ['count', 'volume', 'messages', 'quantity', 'delivered', 'messagecount'],
   market: ['market', 'country', 'countrycode', 'region', 'marketname'],
-  subtype: ['subtype'],
+  subtype: ['subtype', 'pricingsubtype'],
+  referralSource: ['referralsource', 'sourcetype', 'referralsourcetype'],
 };
 
 function canonHeader(name) {
@@ -233,6 +235,7 @@ function fromCsv(text, options) {
         from: normalizePhone(rec.from ?? rec.to),
         status: 'received',
         referral: /referral|ctwa|ad/i.test(rec.origin ?? ''),
+        referralSource: rec.referralSource ? String(rec.referralSource).toLowerCase() : null,
         origin: rec.origin ?? null,
         count: 1,
         source: 'log',

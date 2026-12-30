@@ -7,6 +7,9 @@ import { buildAdvice } from '../src/advice.js';
 import { renderText } from '../src/render.js';
 import { loadRates, buildRateIndex } from '../src/rates.js';
 import { fileURLToPath } from 'node:url';
+import { mkdtempSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 
 const HERO = fileURLToPath(new URL('../examples/october-usage.csv', import.meta.url));
 const FIXTURE = fileURLToPath(new URL('./fixtures/october.ndjson', import.meta.url));
@@ -72,4 +75,37 @@ test('the json output carries the same total as the text', () => {
   const textTotal = text(HERO).match(/TOTAL BILL {3}\$([\d,]+\.\d\d)/)[1].replace(/,/g, '');
   const json = JSON.parse(text(HERO, '--json'));
   assert.equal(json.totals.cost.toFixed(2), Number(textTotal).toFixed(2));
+});
+
+// ---- the invoice audit sections
+
+const NOVEMBER = fileURLToPath(new URL('../examples/november-usage.csv', import.meta.url));
+const AUDIT = [
+  NOVEMBER, '--compare', HERO, '--provider', 'twilio', '--compare-providers',
+  '--invoice-meta', '2704.55', '--invoice-total', '3889.20', '--tax', '14',
+];
+
+test('the audit report fits in 78 columns with every section on', () => {
+  assertFits(text(...AUDIT), 'audit report');
+});
+
+test('the audit report has the provider, the invoice and the change', () => {
+  const output = text(...AUDIT);
+  for (const heading of ['PROVIDER FEES', 'RECONCILIATION WITH YOUR INVOICE', 'WHAT CHANGED SINCE 2026-10', 'WHAT THIS MONTH WOULD COST ELSEWHERE']) {
+    assert.match(output, new RegExp(heading));
+  }
+  assert.match(output, /WITH TWILIO FEES/);
+});
+
+test('a tiered bill shows the tier in the ledger and its own section', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'wa-bill-render-'));
+  const path = join(dir, 'big.csv');
+  writeFileSync(path, [
+    'month,category,market,count,business_phone,direction',
+    '2026-10,utility,EG,150000,+201000000001,out',
+  ].join('\n'));
+  const output = text(path);
+  assert.match(output, /VOLUME TIERS/);
+  assert.match(output, /Utility - Egypt \(tier 2, -5%\)/);
+  assertFits(output, 'tiered bill');
 });

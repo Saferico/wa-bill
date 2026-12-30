@@ -58,10 +58,20 @@ export function parseTimestamp(value) {
   return Number.isNaN(d.getTime()) ? null : d;
 }
 
+// Formatting a date is expensive next to the rest of the loop, and a month of
+// webhooks calls this once per message: keep one formatter per timezone.
+const MONTH_FORMATTERS = new Map();
+function monthFormatter(timeZone) {
+  let formatter = MONTH_FORMATTERS.get(timeZone);
+  if (!formatter) {
+    formatter = new Intl.DateTimeFormat('en-US', { timeZone, year: 'numeric', month: '2-digit' });
+    MONTH_FORMATTERS.set(timeZone, formatter);
+  }
+  return formatter;
+}
+
 export function monthKey(date, timeZone = 'UTC') {
-  const parts = new Intl.DateTimeFormat('en-US', {
-    timeZone, year: 'numeric', month: '2-digit',
-  }).formatToParts(date);
+  const parts = monthFormatter(timeZone).formatToParts(date);
   const y = parts.find((p) => p.type === 'year').value;
   const m = parts.find((p) => p.type === 'month').value;
   return `${y}-${m}`;

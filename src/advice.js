@@ -16,7 +16,7 @@ const UTILITY_WORDS = [
   'expiring', 'confirmation', 'confirmed',
 ];
 
-export function buildAdvice(bill, options = {}) {
+export function buildAdvice(bill, options = {}, extras = {}) {
   const findings = [];
   const total = bill.totals.costMicros;
   const money = (m) => formatMoney(m, bill.currency);
@@ -157,6 +157,97 @@ export function buildAdvice(bill, options = {}) {
     }
   }
 
+  // 8. volume tiers
+  const tiered = (bill.volumeTiers ?? []).filter((t) => t.savedMicros > 0);
+  if (tiered.length) {
+    const saved = tiered.reduce((a, t) => a + t.savedMicros, 0);
+    findings.push({
+      id: 'tiers-applied',
+      severity: 'info',
+      title: `Volume tiers took ${money(saved)} off this bill`,
+      detail: `${tiered.map((t) => `${t.market} ${t.category} reached ${t.discountPct}%`).join(', ')}. `
+        + 'Meta prices each tier only for the messages inside it, and counts the month across your whole business portfolio, '
+        + 'so a second number sending the same market-category moves you up the ladder sooner.',
+      savingMicros: null,
+    });
+  }
+  const nearTier = (bill.volumeTiers ?? [])
+    .filter((t) => t.nextUpTo && t.messagesToNextTier != null && t.messagesToNextTier > 0
+      && t.messagesToNextTier <= Math.max(1000, t.charged * 0.5))
+    .sort((a, b) => a.messagesToNextTier - b.messagesToNextTier)[0];
+  if (nearTier) {
+    findings.push({
+      id: 'tier-headroom',
+      severity: 'info',
+      title: `${group(nearTier.messagesToNextTier)} more ${nearTier.category} messages to the next tier (-${nearTier.nextDiscountPct}%)`,
+      detail: `${nearTier.market} ${nearTier.category} reached ${group(nearTier.charged)} charged messages this month. `
+        + `At ${group(nearTier.nextUpTo)} the rate drops ${nearTier.nextDiscountPct}% for the messages above that line, `
+        + 'and the counter resets on the 1st. Consolidating another number onto this portfolio is the usual way to get there.',
+      savingMicros: null,
+    });
+  }
+
+  // 9. the provider's share of the invoice
+  const provider = extras.provider;
+  if (provider && provider.totalMicros > 0) {
+    findings.push({
+      id: 'provider-fees',
+      severity: 'info',
+      title: `${provider.name} adds ${money(provider.totalMicros)} to Meta's ${money(provider.counts.metaCostMicros)}`,
+      detail: `${percent(provider.totalMicros, provider.invoiceMicros)} of what you pay is the provider, not Meta. `
+        + `${provider.fees.map((f) => `${f.label}: ${money(f.amountMicros)}`).join('; ')}. `
+        + 'This is the part a Meta-only calculator cannot see.',
+      savingMicros: null,
+    });
+  }
+
+  // 10. the invoice itself
+  const recon = extras.reconciliation;
+  if (recon && recon.status !== 'match') {
+    if (recon.status === 'missing-fx') {
+      findings.push({
+        id: 'invoice-gap',
+        severity: 'medium',
+        title: 'The invoice is in another currency, so it cannot be checked yet',
+        detail: `${recon.message}. The log explains ${money(recon.subtotalMicros)} in ${recon.billCurrency} before tax.`,
+        savingMicros: null,
+      });
+    } else {
+      const sign = recon.differenceMicros > 0 ? 'more' : 'less';
+      findings.push({
+        id: 'invoice-gap',
+        severity: recon.differenceMicros > 0 ? 'high' : 'medium',
+        title: `The invoice is ${money(Math.abs(recon.differenceMicros))} ${sign} than this log explains`,
+        detail: `Expected ${money(recon.expectedMicros)} (${money(recon.metaMicros)} of Meta charges`
+          + `${recon.providerMicros ? `, ${money(recon.providerMicros)} of provider fees` : ''}`
+          + `${recon.taxPct ? `, ${money(recon.taxMicros)} of tax at ${recon.taxPct}%` : ''}), invoice ${money(recon.invoiceMicros)}. `
+          + `The causes worth checking first are listed under RECONCILIATION.`,
+        savingMicros: null,
+      });
+    }
+  }
+
+  // 11. what changed since the comparison month
+  const comparison = extras.comparison;
+  if (comparison && comparison.deltaMicros !== 0) {
+    const e = comparison.effects;
+    const parts = [];
+    if (e.volumeMicros) parts.push(`${money(e.volumeMicros)} from volume`);
+    if (e.rateMicros) parts.push(`${money(e.rateMicros)} from rates`);
+    if (e.otherMicros) parts.push(`${money(e.otherMicros)} from the mix`);
+    const top = comparison.lines.find((row) => row.deltaMicros !== 0) ?? comparison.lines[0];
+    findings.push({
+      id: 'month-change',
+      severity: 'high',
+      title: `The bill moved ${money(comparison.deltaMicros)} since ${comparison.previous.period.months?.join(', ') || 'the comparison month'}`,
+      detail: `${money(comparison.previous.costMicros)} to ${money(comparison.current.costMicros)}: ${parts.join(', ')}. `
+        + (top ? `The biggest single mover is ${top.category} to ${top.market}: ${money(top.deltaMicros)} `
+          + `(${group(top.previousCharged)} to ${group(top.currentCharged)} charged messages).` : '')
+        + ' Volume is the part you chose; rate is the part Meta or your provider changed; the mix is where the traffic moved.',
+      savingMicros: null,
+    });
+  }
+
   const reclassSaving = findings
     .filter((f) => f.id.startsWith('reclassify:'))
     .reduce((sum, f) => sum + (f.savingMicros ?? 0), 0);
@@ -170,6 +261,7 @@ export function buildAdvice(bill, options = {}) {
     assumptions: [
       'Same volume and mix as this month, at the rates in the rate file.',
       `The free tier of ${group(bill.rates.freeTierLimit)} service messages resets, so any service overage repeats.`,
+      bill.rates.tiersEnabled ? 'Volume tiers reset on the 1st too, so the same volume reaches the same tier.' : 'Volume tiers are switched off for this run.',
       'No new campaigns, no price change from Meta.',
     ],
   };

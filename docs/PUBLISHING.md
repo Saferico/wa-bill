@@ -4,7 +4,7 @@ Nothing here is done automatically. This is the list for the day the repository 
 
 ## Repository description (the About box)
 
-> Explain a WhatsApp Cloud API bill line by line: per-message rates, the free service tier, ad windows, and what to change next month.
+> Audit a WhatsApp Business Platform bill: Meta's per-message rates and volume tiers, your BSP's fees, and the difference between the invoice you were sent and what your own webhook log explains.
 
 ## Topics
 
@@ -17,8 +17,10 @@ meta
 pricing
 billing
 cost-analysis
+invoice-reconciliation
+bill-audit
 per-message-pricing
-conversation-pricing
+volume-tiers
 marketing-messages
 utility-templates
 service-messages

@@ -7,18 +7,22 @@
     "source": "https://developers.facebook.com/docs/whatsapp/pricing",
     "interactiveRates": "https://business.whatsapp.com/products/platform-pricing",
     "verifiedAt": "2026-12-30",
-    "note": "Meta may change rates on the 1st of any quarter. Check the current card before you rely on these numbers.",
+    "note": "Meta may change rates on the 1st of any quarter. Check the current card before you rely on these numbers. Volume tiers are per market and category, in the tiers block of each market.",
     "nextCard": {
       "effectiveFrom": "2027-01-01",
       "affects": "India, Indonesia and Colombia only. No change for Egypt, Saudi Arabia or the UAE."
-    }
+    },
+    "tiersSource": "https://developers.facebook.com/docs/whatsapp/pricing/volume-tiers (USD rate card with volume tiers, effective 2026-10-01)"
   },
   "rules": {
     "serviceFreeTierPerMonth": 1000,
     "serviceChargedFrom": "2026-10-01",
     "utilityInCswChargedFrom": "2026-10-01",
     "fepWindowDays": 7,
-    "cswHours": 24
+    "cswHours": 24,
+    "fepWindowHoursPost": 72,
+    "paidExemptUntil": "2027-12-31",
+    "volumeTiersEnabled": true
   },
   "categories": [
     "marketing",
@@ -39,6 +43,73 @@
         "utility": 0.026,
         "authentication": 0.026,
         "service": 0.026
+      },
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 100000,
+            "rate": 0.026,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0247,
+            "discountPct": 5
+          },
+          {
+            "upTo": 4500000,
+            "rate": 0.0234,
+            "discountPct": 10
+          },
+          {
+            "upTo": 15000000,
+            "rate": 0.0221,
+            "discountPct": 15
+          },
+          {
+            "upTo": 30000000,
+            "rate": 0.0208,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0195,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 120000,
+            "rate": 0.026,
+            "discountPct": 0
+          },
+          {
+            "upTo": 400000,
+            "rate": 0.0247,
+            "discountPct": 5
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0234,
+            "discountPct": 10
+          },
+          {
+            "upTo": 5000000,
+            "rate": 0.0221,
+            "discountPct": 15
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0208,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0195,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": null
       }
     },
     "Bangladesh": {
@@ -54,7 +125,105 @@
         "authentication": 0.0037,
         "service": 0.0037
       },
-      "authInternational": 0.096
+      "authInternational": 0.096,
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 150000,
+            "rate": 0.0037,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0035,
+            "discountPct": 5
+          },
+          {
+            "upTo": 4000000,
+            "rate": 0.0033,
+            "discountPct": 10
+          },
+          {
+            "upTo": 25000000,
+            "rate": 0.0031,
+            "discountPct": 15
+          },
+          {
+            "upTo": 50000000,
+            "rate": 0.003,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0028,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 100000,
+            "rate": 0.0037,
+            "discountPct": 0
+          },
+          {
+            "upTo": 300000,
+            "rate": 0.0035,
+            "discountPct": 5
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0033,
+            "discountPct": 10
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0031,
+            "discountPct": 15
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.003,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0028,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": [
+          {
+            "upTo": 100000,
+            "rate": 0.096,
+            "discountPct": 0
+          },
+          {
+            "upTo": 300000,
+            "rate": 0.0912,
+            "discountPct": 5
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0864,
+            "discountPct": 10
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0816,
+            "discountPct": 15
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0768,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.072,
+            "discountPct": 25
+          }
+        ]
+      }
     },
     "Brazil": {
       "countries": [
@@ -68,6 +237,73 @@
         "utility": 0.0068,
         "authentication": 0.0068,
         "service": 0.0068
+      },
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 250000,
+            "rate": 0.0068,
+            "discountPct": 0
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.0065,
+            "discountPct": 5
+          },
+          {
+            "upTo": 17000000,
+            "rate": 0.0061,
+            "discountPct": 10
+          },
+          {
+            "upTo": 35000000,
+            "rate": 0.0058,
+            "discountPct": 15
+          },
+          {
+            "upTo": 70000000,
+            "rate": 0.0054,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0051,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 500000,
+            "rate": 0.0068,
+            "discountPct": 0
+          },
+          {
+            "upTo": 3000000,
+            "rate": 0.0065,
+            "discountPct": 5
+          },
+          {
+            "upTo": 5250000,
+            "rate": 0.0061,
+            "discountPct": 10
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0058,
+            "discountPct": 15
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0054,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0051,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": null
       }
     },
     "Chile": {
@@ -82,6 +318,73 @@
         "utility": 0.02,
         "authentication": 0.02,
         "service": 0.02
+      },
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 100000,
+            "rate": 0.02,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.019,
+            "discountPct": 5
+          },
+          {
+            "upTo": 4500000,
+            "rate": 0.018,
+            "discountPct": 10
+          },
+          {
+            "upTo": 15000000,
+            "rate": 0.017,
+            "discountPct": 15
+          },
+          {
+            "upTo": 30000000,
+            "rate": 0.016,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.015,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 120000,
+            "rate": 0.02,
+            "discountPct": 0
+          },
+          {
+            "upTo": 400000,
+            "rate": 0.019,
+            "discountPct": 5
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.018,
+            "discountPct": 10
+          },
+          {
+            "upTo": 5000000,
+            "rate": 0.017,
+            "discountPct": 15
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.016,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.015,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": null
       }
     },
     "Colombia": {
@@ -96,6 +399,73 @@
         "utility": 0.0008,
         "authentication": 0.0008,
         "service": 0.0008
+      },
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 100000,
+            "rate": 0.0008,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0008,
+            "discountPct": 5
+          },
+          {
+            "upTo": 4500000,
+            "rate": 0.0007,
+            "discountPct": 10
+          },
+          {
+            "upTo": 15000000,
+            "rate": 0.0007,
+            "discountPct": 15
+          },
+          {
+            "upTo": 30000000,
+            "rate": 0.0006,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0006,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 120000,
+            "rate": 0.0008,
+            "discountPct": 0
+          },
+          {
+            "upTo": 400000,
+            "rate": 0.0008,
+            "discountPct": 5
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0007,
+            "discountPct": 10
+          },
+          {
+            "upTo": 5000000,
+            "rate": 0.0007,
+            "discountPct": 15
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0006,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0006,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": null
       }
     },
     "Egypt": {
@@ -111,7 +481,105 @@
         "authentication": 0.0036,
         "service": 0.0036
       },
-      "authInternational": 0.065
+      "authInternational": 0.065,
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 100000,
+            "rate": 0.0036,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0034,
+            "discountPct": 5
+          },
+          {
+            "upTo": 4500000,
+            "rate": 0.0032,
+            "discountPct": 10
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0031,
+            "discountPct": 15
+          },
+          {
+            "upTo": 80000000,
+            "rate": 0.0029,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0027,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 300000,
+            "rate": 0.0036,
+            "discountPct": 0
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.0034,
+            "discountPct": 5
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0032,
+            "discountPct": 10
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0031,
+            "discountPct": 15
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0029,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0027,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": [
+          {
+            "upTo": 300000,
+            "rate": 0.065,
+            "discountPct": 0
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.0618,
+            "discountPct": 5
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0585,
+            "discountPct": 10
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0553,
+            "discountPct": 15
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.052,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0488,
+            "discountPct": 25
+          }
+        ]
+      }
     },
     "France": {
       "countries": [
@@ -125,6 +593,73 @@
         "utility": 0.03,
         "authentication": 0.03,
         "service": 0.03
+      },
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 100000,
+            "rate": 0.03,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0285,
+            "discountPct": 5
+          },
+          {
+            "upTo": 4500000,
+            "rate": 0.027,
+            "discountPct": 10
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0255,
+            "discountPct": 15
+          },
+          {
+            "upTo": 80000000,
+            "rate": 0.024,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0225,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 300000,
+            "rate": 0.03,
+            "discountPct": 0
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.0285,
+            "discountPct": 5
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.027,
+            "discountPct": 10
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0255,
+            "discountPct": 15
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.024,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0225,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": null
       }
     },
     "Germany": {
@@ -139,6 +674,73 @@
         "utility": 0.055,
         "authentication": 0.055,
         "service": 0.055
+      },
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 100000,
+            "rate": 0.055,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0523,
+            "discountPct": 5
+          },
+          {
+            "upTo": 4500000,
+            "rate": 0.0495,
+            "discountPct": 10
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0468,
+            "discountPct": 15
+          },
+          {
+            "upTo": 80000000,
+            "rate": 0.044,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0413,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 300000,
+            "rate": 0.055,
+            "discountPct": 0
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.0523,
+            "discountPct": 5
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0495,
+            "discountPct": 10
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0468,
+            "discountPct": 15
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.044,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0413,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": null
       }
     },
     "Hong Kong": {
@@ -153,6 +755,73 @@
         "utility": 0.026,
         "authentication": 0.026,
         "service": 0.026
+      },
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 150000,
+            "rate": 0.026,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0247,
+            "discountPct": 5
+          },
+          {
+            "upTo": 4000000,
+            "rate": 0.0234,
+            "discountPct": 10
+          },
+          {
+            "upTo": 25000000,
+            "rate": 0.0221,
+            "discountPct": 15
+          },
+          {
+            "upTo": 50000000,
+            "rate": 0.0208,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0195,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 100000,
+            "rate": 0.026,
+            "discountPct": 0
+          },
+          {
+            "upTo": 300000,
+            "rate": 0.0247,
+            "discountPct": 5
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0234,
+            "discountPct": 10
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0221,
+            "discountPct": 15
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0208,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0195,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": null
       }
     },
     "Hungary": {
@@ -167,6 +836,73 @@
         "utility": 0.035,
         "authentication": 0.035,
         "service": 0.035
+      },
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 100000,
+            "rate": 0.035,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0333,
+            "discountPct": 5
+          },
+          {
+            "upTo": 4500000,
+            "rate": 0.0315,
+            "discountPct": 10
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0298,
+            "discountPct": 15
+          },
+          {
+            "upTo": 80000000,
+            "rate": 0.028,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0263,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 300000,
+            "rate": 0.035,
+            "discountPct": 0
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.0333,
+            "discountPct": 5
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0315,
+            "discountPct": 10
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0298,
+            "discountPct": 15
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.028,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0263,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": null
       }
     },
     "India": {
@@ -182,7 +918,105 @@
         "authentication": 0.0014,
         "service": 0.0014
       },
-      "authInternational": 0.0304
+      "authInternational": 0.0304,
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 25000000,
+            "rate": 0.0014,
+            "discountPct": 0
+          },
+          {
+            "upTo": 50000000,
+            "rate": 0.0013,
+            "discountPct": 6
+          },
+          {
+            "upTo": 100000000,
+            "rate": 0.0012,
+            "discountPct": 12
+          },
+          {
+            "upTo": 200000000,
+            "rate": 0.0011,
+            "discountPct": 18
+          },
+          {
+            "upTo": 300000000,
+            "rate": 0.0011,
+            "discountPct": 24
+          },
+          {
+            "upTo": null,
+            "rate": 0.001,
+            "discountPct": 30
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 750000,
+            "rate": 0.0014,
+            "discountPct": 0
+          },
+          {
+            "upTo": 15000000,
+            "rate": 0.0013,
+            "discountPct": 6
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0012,
+            "discountPct": 12
+          },
+          {
+            "upTo": 50000000,
+            "rate": 0.0011,
+            "discountPct": 18
+          },
+          {
+            "upTo": 100000000,
+            "rate": 0.0011,
+            "discountPct": 24
+          },
+          {
+            "upTo": null,
+            "rate": 0.001,
+            "discountPct": 30
+          }
+        ],
+        "authenticationInternational": [
+          {
+            "upTo": 750000,
+            "rate": 0.0304,
+            "discountPct": 0
+          },
+          {
+            "upTo": 15000000,
+            "rate": 0.0286,
+            "discountPct": 6
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0268,
+            "discountPct": 12
+          },
+          {
+            "upTo": 50000000,
+            "rate": 0.0249,
+            "discountPct": 18
+          },
+          {
+            "upTo": 100000000,
+            "rate": 0.0231,
+            "discountPct": 24
+          },
+          {
+            "upTo": null,
+            "rate": 0.0213,
+            "discountPct": 30
+          }
+        ]
+      }
     },
     "Indonesia": {
       "countries": [
@@ -197,7 +1031,105 @@
         "authentication": 0.025,
         "service": 0.025
       },
-      "authInternational": 0.136
+      "authInternational": 0.136,
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 750000,
+            "rate": 0.025,
+            "discountPct": 0
+          },
+          {
+            "upTo": 4000000,
+            "rate": 0.0238,
+            "discountPct": 5
+          },
+          {
+            "upTo": 25000000,
+            "rate": 0.0225,
+            "discountPct": 10
+          },
+          {
+            "upTo": 75000000,
+            "rate": 0.0213,
+            "discountPct": 15
+          },
+          {
+            "upTo": 150000000,
+            "rate": 0.02,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0188,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 750000,
+            "rate": 0.025,
+            "discountPct": 0
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.0238,
+            "discountPct": 5
+          },
+          {
+            "upTo": 6000000,
+            "rate": 0.0225,
+            "discountPct": 10
+          },
+          {
+            "upTo": 30000000,
+            "rate": 0.0213,
+            "discountPct": 15
+          },
+          {
+            "upTo": 60000000,
+            "rate": 0.02,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0188,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": [
+          {
+            "upTo": 750000,
+            "rate": 0.136,
+            "discountPct": 0
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.1292,
+            "discountPct": 5
+          },
+          {
+            "upTo": 6000000,
+            "rate": 0.1224,
+            "discountPct": 10
+          },
+          {
+            "upTo": 30000000,
+            "rate": 0.1156,
+            "discountPct": 15
+          },
+          {
+            "upTo": 60000000,
+            "rate": 0.1088,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.102,
+            "discountPct": 25
+          }
+        ]
+      }
     },
     "Iraq": {
       "countries": [
@@ -212,7 +1144,105 @@
         "authentication": 0.0079,
         "service": 0.0079
       },
-      "authInternational": 0.128
+      "authInternational": 0.128,
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 100000,
+            "rate": 0.0079,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0075,
+            "discountPct": 5
+          },
+          {
+            "upTo": 4500000,
+            "rate": 0.0071,
+            "discountPct": 10
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0067,
+            "discountPct": 15
+          },
+          {
+            "upTo": 80000000,
+            "rate": 0.0063,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0059,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 300000,
+            "rate": 0.0079,
+            "discountPct": 0
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.0075,
+            "discountPct": 5
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0071,
+            "discountPct": 10
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0067,
+            "discountPct": 15
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0063,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0059,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": [
+          {
+            "upTo": 300000,
+            "rate": 0.128,
+            "discountPct": 0
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.1216,
+            "discountPct": 5
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.1152,
+            "discountPct": 10
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.1088,
+            "discountPct": 15
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.1024,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.096,
+            "discountPct": 25
+          }
+        ]
+      }
     },
     "Israel": {
       "countries": [
@@ -226,6 +1256,73 @@
         "utility": 0.0053,
         "authentication": 0.0053,
         "service": 0.0053
+      },
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 100000,
+            "rate": 0.0053,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.005,
+            "discountPct": 5
+          },
+          {
+            "upTo": 4500000,
+            "rate": 0.0048,
+            "discountPct": 10
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0045,
+            "discountPct": 15
+          },
+          {
+            "upTo": 80000000,
+            "rate": 0.0042,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.004,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 300000,
+            "rate": 0.0053,
+            "discountPct": 0
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.005,
+            "discountPct": 5
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0048,
+            "discountPct": 10
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0045,
+            "discountPct": 15
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0042,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.004,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": null
       }
     },
     "Italy": {
@@ -240,6 +1337,73 @@
         "utility": 0.03,
         "authentication": 0.03,
         "service": 0.03
+      },
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 100000,
+            "rate": 0.03,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0285,
+            "discountPct": 5
+          },
+          {
+            "upTo": 4500000,
+            "rate": 0.027,
+            "discountPct": 10
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0255,
+            "discountPct": 15
+          },
+          {
+            "upTo": 80000000,
+            "rate": 0.024,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0225,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 300000,
+            "rate": 0.03,
+            "discountPct": 0
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.0285,
+            "discountPct": 5
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.027,
+            "discountPct": 10
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0255,
+            "discountPct": 15
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.024,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0225,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": null
       }
     },
     "Kazakhstan": {
@@ -256,7 +1420,105 @@
         "authentication": 0.018,
         "service": 0.018
       },
-      "authInternational": 0.16
+      "authInternational": 0.16,
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 80000,
+            "rate": 0.018,
+            "discountPct": 0
+          },
+          {
+            "upTo": 750000,
+            "rate": 0.0171,
+            "discountPct": 5
+          },
+          {
+            "upTo": 2250000,
+            "rate": 0.0162,
+            "discountPct": 10
+          },
+          {
+            "upTo": 3000000,
+            "rate": 0.0153,
+            "discountPct": 15
+          },
+          {
+            "upTo": 6000000,
+            "rate": 0.0144,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0135,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 100000,
+            "rate": 0.018,
+            "discountPct": 0
+          },
+          {
+            "upTo": 500000,
+            "rate": 0.0171,
+            "discountPct": 5
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.0162,
+            "discountPct": 10
+          },
+          {
+            "upTo": 5000000,
+            "rate": 0.0153,
+            "discountPct": 15
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0144,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0135,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": [
+          {
+            "upTo": 100000,
+            "rate": 0.16,
+            "discountPct": 0
+          },
+          {
+            "upTo": 500000,
+            "rate": 0.152,
+            "discountPct": 5
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.144,
+            "discountPct": 10
+          },
+          {
+            "upTo": 5000000,
+            "rate": 0.136,
+            "discountPct": 15
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.128,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.12,
+            "discountPct": 25
+          }
+        ]
+      }
     },
     "Kuwait": {
       "countries": [
@@ -271,7 +1533,105 @@
         "authentication": 0.044,
         "service": 0.044
       },
-      "authInternational": 0.12
+      "authInternational": 0.12,
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 100000,
+            "rate": 0.044,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0418,
+            "discountPct": 5
+          },
+          {
+            "upTo": 4500000,
+            "rate": 0.0396,
+            "discountPct": 10
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0374,
+            "discountPct": 15
+          },
+          {
+            "upTo": 80000000,
+            "rate": 0.0352,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.033,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 300000,
+            "rate": 0.044,
+            "discountPct": 0
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.0418,
+            "discountPct": 5
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0396,
+            "discountPct": 10
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0374,
+            "discountPct": 15
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0352,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.033,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": [
+          {
+            "upTo": 300000,
+            "rate": 0.12,
+            "discountPct": 0
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.114,
+            "discountPct": 5
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.108,
+            "discountPct": 10
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.102,
+            "discountPct": 15
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.096,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.09,
+            "discountPct": 25
+          }
+        ]
+      }
     },
     "Malaysia": {
       "countries": [
@@ -286,7 +1646,105 @@
         "authentication": 0.014,
         "service": 0.014
       },
-      "authInternational": 0.0418
+      "authInternational": 0.0418,
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 150000,
+            "rate": 0.014,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0133,
+            "discountPct": 5
+          },
+          {
+            "upTo": 4000000,
+            "rate": 0.0126,
+            "discountPct": 10
+          },
+          {
+            "upTo": 25000000,
+            "rate": 0.0119,
+            "discountPct": 15
+          },
+          {
+            "upTo": 50000000,
+            "rate": 0.0112,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0105,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 100000,
+            "rate": 0.014,
+            "discountPct": 0
+          },
+          {
+            "upTo": 300000,
+            "rate": 0.0133,
+            "discountPct": 5
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0126,
+            "discountPct": 10
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0119,
+            "discountPct": 15
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0112,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0105,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": [
+          {
+            "upTo": 100000,
+            "rate": 0.0418,
+            "discountPct": 0
+          },
+          {
+            "upTo": 300000,
+            "rate": 0.0397,
+            "discountPct": 5
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0376,
+            "discountPct": 10
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0355,
+            "discountPct": 15
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0334,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0314,
+            "discountPct": 25
+          }
+        ]
+      }
     },
     "Mexico": {
       "countries": [
@@ -300,6 +1758,73 @@
         "utility": 0.0085,
         "authentication": 0.0085,
         "service": 0.0085
+      },
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 1000000,
+            "rate": 0.0085,
+            "discountPct": 0
+          },
+          {
+            "upTo": 5000000,
+            "rate": 0.0081,
+            "discountPct": 5
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0077,
+            "discountPct": 10
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0072,
+            "discountPct": 15
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0068,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0064,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 250000,
+            "rate": 0.0085,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0081,
+            "discountPct": 5
+          },
+          {
+            "upTo": 3000000,
+            "rate": 0.0077,
+            "discountPct": 10
+          },
+          {
+            "upTo": 5000000,
+            "rate": 0.0072,
+            "discountPct": 15
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0068,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0064,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": null
       }
     },
     "Morocco": {
@@ -315,7 +1840,105 @@
         "authentication": 0.023,
         "service": 0.023
       },
-      "authInternational": 0.0811
+      "authInternational": 0.0811,
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 100000,
+            "rate": 0.023,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0219,
+            "discountPct": 5
+          },
+          {
+            "upTo": 4500000,
+            "rate": 0.0207,
+            "discountPct": 10
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0196,
+            "discountPct": 15
+          },
+          {
+            "upTo": 80000000,
+            "rate": 0.0184,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0173,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 300000,
+            "rate": 0.023,
+            "discountPct": 0
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.0219,
+            "discountPct": 5
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0207,
+            "discountPct": 10
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0196,
+            "discountPct": 15
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0184,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0173,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": [
+          {
+            "upTo": 300000,
+            "rate": 0.0811,
+            "discountPct": 0
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.077,
+            "discountPct": 5
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.073,
+            "discountPct": 10
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0689,
+            "discountPct": 15
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0649,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0608,
+            "discountPct": 25
+          }
+        ]
+      }
     },
     "Nepal": {
       "countries": [
@@ -330,7 +1953,105 @@
         "authentication": 0.0034,
         "service": 0.0034
       },
-      "authInternational": 0.112
+      "authInternational": 0.112,
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 150000,
+            "rate": 0.0034,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0032,
+            "discountPct": 5
+          },
+          {
+            "upTo": 4000000,
+            "rate": 0.0031,
+            "discountPct": 10
+          },
+          {
+            "upTo": 25000000,
+            "rate": 0.0029,
+            "discountPct": 15
+          },
+          {
+            "upTo": 50000000,
+            "rate": 0.0027,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0026,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 100000,
+            "rate": 0.0034,
+            "discountPct": 0
+          },
+          {
+            "upTo": 300000,
+            "rate": 0.0032,
+            "discountPct": 5
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0031,
+            "discountPct": 10
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0029,
+            "discountPct": 15
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0027,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0026,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": [
+          {
+            "upTo": 100000,
+            "rate": 0.112,
+            "discountPct": 0
+          },
+          {
+            "upTo": 300000,
+            "rate": 0.1064,
+            "discountPct": 5
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.1008,
+            "discountPct": 10
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0952,
+            "discountPct": 15
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0896,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.084,
+            "discountPct": 25
+          }
+        ]
+      }
     },
     "Netherlands": {
       "countries": [
@@ -344,6 +2065,73 @@
         "utility": 0.05,
         "authentication": 0.05,
         "service": 0.05
+      },
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 100000,
+            "rate": 0.05,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0475,
+            "discountPct": 5
+          },
+          {
+            "upTo": 4500000,
+            "rate": 0.045,
+            "discountPct": 10
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0425,
+            "discountPct": 15
+          },
+          {
+            "upTo": 80000000,
+            "rate": 0.04,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0375,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 300000,
+            "rate": 0.05,
+            "discountPct": 0
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.0475,
+            "discountPct": 5
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.045,
+            "discountPct": 10
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0425,
+            "discountPct": 15
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.04,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0375,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": null
       }
     },
     "Nigeria": {
@@ -359,7 +2147,105 @@
         "authentication": 0.0067,
         "service": 0.0067
       },
-      "authInternational": 0.075
+      "authInternational": 0.075,
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 100000,
+            "rate": 0.0067,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0064,
+            "discountPct": 5
+          },
+          {
+            "upTo": 4500000,
+            "rate": 0.006,
+            "discountPct": 10
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0057,
+            "discountPct": 15
+          },
+          {
+            "upTo": 80000000,
+            "rate": 0.0054,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.005,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 300000,
+            "rate": 0.0067,
+            "discountPct": 0
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.0064,
+            "discountPct": 5
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.006,
+            "discountPct": 10
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0057,
+            "discountPct": 15
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0054,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.005,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": [
+          {
+            "upTo": 300000,
+            "rate": 0.075,
+            "discountPct": 0
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.0713,
+            "discountPct": 5
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0675,
+            "discountPct": 10
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0638,
+            "discountPct": 15
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.06,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0563,
+            "discountPct": 25
+          }
+        ]
+      }
     },
     "North America": {
       "countries": [
@@ -374,6 +2260,73 @@
         "utility": 0.0034,
         "authentication": 0.0034,
         "service": 0.0034
+      },
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 80000,
+            "rate": 0.0034,
+            "discountPct": 0
+          },
+          {
+            "upTo": 750000,
+            "rate": 0.0032,
+            "discountPct": 5
+          },
+          {
+            "upTo": 2250000,
+            "rate": 0.0031,
+            "discountPct": 10
+          },
+          {
+            "upTo": 3000000,
+            "rate": 0.0029,
+            "discountPct": 15
+          },
+          {
+            "upTo": 6000000,
+            "rate": 0.0027,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0026,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 100000,
+            "rate": 0.0034,
+            "discountPct": 0
+          },
+          {
+            "upTo": 500000,
+            "rate": 0.0032,
+            "discountPct": 5
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.0031,
+            "discountPct": 10
+          },
+          {
+            "upTo": 5000000,
+            "rate": 0.0029,
+            "discountPct": 15
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0027,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0026,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": null
       }
     },
     "Oman": {
@@ -389,7 +2342,105 @@
         "authentication": 0.0247,
         "service": 0.0247
       },
-      "authInternational": 0.06
+      "authInternational": 0.06,
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 100000,
+            "rate": 0.0247,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0235,
+            "discountPct": 5
+          },
+          {
+            "upTo": 4500000,
+            "rate": 0.0222,
+            "discountPct": 10
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.021,
+            "discountPct": 15
+          },
+          {
+            "upTo": 80000000,
+            "rate": 0.0198,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0185,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 300000,
+            "rate": 0.0247,
+            "discountPct": 0
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.0235,
+            "discountPct": 5
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0222,
+            "discountPct": 10
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.021,
+            "discountPct": 15
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0198,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0185,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": [
+          {
+            "upTo": 300000,
+            "rate": 0.06,
+            "discountPct": 0
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.057,
+            "discountPct": 5
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.054,
+            "discountPct": 10
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.051,
+            "discountPct": 15
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.048,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.045,
+            "discountPct": 25
+          }
+        ]
+      }
     },
     "Pakistan": {
       "countries": [
@@ -404,7 +2455,105 @@
         "authentication": 0.015,
         "service": 0.015
       },
-      "authInternational": 0.075
+      "authInternational": 0.075,
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 150000,
+            "rate": 0.015,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0143,
+            "discountPct": 5
+          },
+          {
+            "upTo": 4000000,
+            "rate": 0.0135,
+            "discountPct": 10
+          },
+          {
+            "upTo": 25000000,
+            "rate": 0.0128,
+            "discountPct": 15
+          },
+          {
+            "upTo": 50000000,
+            "rate": 0.012,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0113,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 100000,
+            "rate": 0.015,
+            "discountPct": 0
+          },
+          {
+            "upTo": 300000,
+            "rate": 0.0143,
+            "discountPct": 5
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0135,
+            "discountPct": 10
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0128,
+            "discountPct": 15
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.012,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0113,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": [
+          {
+            "upTo": 100000,
+            "rate": 0.075,
+            "discountPct": 0
+          },
+          {
+            "upTo": 300000,
+            "rate": 0.0713,
+            "discountPct": 5
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0675,
+            "discountPct": 10
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0638,
+            "discountPct": 15
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.06,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0563,
+            "discountPct": 25
+          }
+        ]
+      }
     },
     "Peru": {
       "countries": [
@@ -418,6 +2567,73 @@
         "utility": 0.03,
         "authentication": 0.03,
         "service": 0.03
+      },
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 100000,
+            "rate": 0.03,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0285,
+            "discountPct": 5
+          },
+          {
+            "upTo": 4500000,
+            "rate": 0.027,
+            "discountPct": 10
+          },
+          {
+            "upTo": 15000000,
+            "rate": 0.0255,
+            "discountPct": 15
+          },
+          {
+            "upTo": 30000000,
+            "rate": 0.024,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0225,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 120000,
+            "rate": 0.03,
+            "discountPct": 0
+          },
+          {
+            "upTo": 400000,
+            "rate": 0.0285,
+            "discountPct": 5
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.027,
+            "discountPct": 10
+          },
+          {
+            "upTo": 5000000,
+            "rate": 0.0255,
+            "discountPct": 15
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.024,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0225,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": null
       }
     },
     "Poland": {
@@ -432,6 +2648,73 @@
         "utility": 0.0122,
         "authentication": 0.0122,
         "service": 0.0122
+      },
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 100000,
+            "rate": 0.0122,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0116,
+            "discountPct": 5
+          },
+          {
+            "upTo": 4500000,
+            "rate": 0.011,
+            "discountPct": 10
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0104,
+            "discountPct": 15
+          },
+          {
+            "upTo": 80000000,
+            "rate": 0.0098,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0092,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 300000,
+            "rate": 0.0122,
+            "discountPct": 0
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.0116,
+            "discountPct": 5
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.011,
+            "discountPct": 10
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0104,
+            "discountPct": 15
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0098,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0092,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": null
       }
     },
     "Qatar": {
@@ -446,6 +2729,73 @@
         "utility": 0.012,
         "authentication": 0.012,
         "service": 0.012
+      },
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 100000,
+            "rate": 0.012,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0114,
+            "discountPct": 5
+          },
+          {
+            "upTo": 4500000,
+            "rate": 0.0108,
+            "discountPct": 10
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0102,
+            "discountPct": 15
+          },
+          {
+            "upTo": 80000000,
+            "rate": 0.0096,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.009,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 300000,
+            "rate": 0.012,
+            "discountPct": 0
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.0114,
+            "discountPct": 5
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0108,
+            "discountPct": 10
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0102,
+            "discountPct": 15
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0096,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.009,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": null
       }
     },
     "Rest of Africa": {
@@ -538,6 +2888,73 @@
         "utility": 0.004,
         "authentication": 0.004,
         "service": 0.004
+      },
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 100000,
+            "rate": 0.004,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0038,
+            "discountPct": 5
+          },
+          {
+            "upTo": 4500000,
+            "rate": 0.0036,
+            "discountPct": 10
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0034,
+            "discountPct": 15
+          },
+          {
+            "upTo": 80000000,
+            "rate": 0.0032,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.003,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 300000,
+            "rate": 0.004,
+            "discountPct": 0
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.0038,
+            "discountPct": 5
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0036,
+            "discountPct": 10
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0034,
+            "discountPct": 15
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0032,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.003,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": null
       }
     },
     "Rest of Asia Pacific": {
@@ -582,6 +2999,73 @@
         "utility": 0.0113,
         "authentication": 0.0113,
         "service": 0.0113
+      },
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 150000,
+            "rate": 0.0113,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0107,
+            "discountPct": 5
+          },
+          {
+            "upTo": 4000000,
+            "rate": 0.0102,
+            "discountPct": 10
+          },
+          {
+            "upTo": 25000000,
+            "rate": 0.0096,
+            "discountPct": 15
+          },
+          {
+            "upTo": 50000000,
+            "rate": 0.009,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0085,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 100000,
+            "rate": 0.0113,
+            "discountPct": 0
+          },
+          {
+            "upTo": 300000,
+            "rate": 0.0107,
+            "discountPct": 5
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0102,
+            "discountPct": 10
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0096,
+            "discountPct": 15
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.009,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0085,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": null
       }
     },
     "Rest of Central & Eastern Europe": {
@@ -626,6 +3110,73 @@
         "utility": 0.0212,
         "authentication": 0.0212,
         "service": 0.0212
+      },
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 100000,
+            "rate": 0.0212,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0201,
+            "discountPct": 5
+          },
+          {
+            "upTo": 4500000,
+            "rate": 0.019,
+            "discountPct": 10
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.018,
+            "discountPct": 15
+          },
+          {
+            "upTo": 80000000,
+            "rate": 0.0169,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0159,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 300000,
+            "rate": 0.0212,
+            "discountPct": 0
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.0201,
+            "discountPct": 5
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.019,
+            "discountPct": 10
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.018,
+            "discountPct": 15
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0169,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0159,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": null
       }
     },
     "Rest of Latin America": {
@@ -672,6 +3223,73 @@
         "utility": 0.0113,
         "authentication": 0.0113,
         "service": 0.0113
+      },
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 100000,
+            "rate": 0.0113,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0107,
+            "discountPct": 5
+          },
+          {
+            "upTo": 4500000,
+            "rate": 0.0102,
+            "discountPct": 10
+          },
+          {
+            "upTo": 15000000,
+            "rate": 0.0096,
+            "discountPct": 15
+          },
+          {
+            "upTo": 30000000,
+            "rate": 0.009,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0085,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 120000,
+            "rate": 0.0113,
+            "discountPct": 0
+          },
+          {
+            "upTo": 400000,
+            "rate": 0.0107,
+            "discountPct": 5
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0102,
+            "discountPct": 10
+          },
+          {
+            "upTo": 5000000,
+            "rate": 0.0096,
+            "discountPct": 15
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.009,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0085,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": null
       }
     },
     "Rest of Middle East": {
@@ -692,6 +3310,73 @@
         "utility": 0.0091,
         "authentication": 0.0091,
         "service": 0.0091
+      },
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 100000,
+            "rate": 0.0091,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0086,
+            "discountPct": 5
+          },
+          {
+            "upTo": 4500000,
+            "rate": 0.0082,
+            "discountPct": 10
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0077,
+            "discountPct": 15
+          },
+          {
+            "upTo": 80000000,
+            "rate": 0.0073,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0068,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 300000,
+            "rate": 0.0091,
+            "discountPct": 0
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.0086,
+            "discountPct": 5
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0082,
+            "discountPct": 10
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0077,
+            "discountPct": 15
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0073,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0068,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": null
       }
     },
     "Rest of Western Europe": {
@@ -722,6 +3407,73 @@
         "utility": 0.0171,
         "authentication": 0.0171,
         "service": 0.0171
+      },
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 100000,
+            "rate": 0.0171,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0162,
+            "discountPct": 5
+          },
+          {
+            "upTo": 4500000,
+            "rate": 0.0154,
+            "discountPct": 10
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0145,
+            "discountPct": 15
+          },
+          {
+            "upTo": 80000000,
+            "rate": 0.0137,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0128,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 300000,
+            "rate": 0.0171,
+            "discountPct": 0
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.0162,
+            "discountPct": 5
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0154,
+            "discountPct": 10
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0145,
+            "discountPct": 15
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0137,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0128,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": null
       }
     },
     "Romania": {
@@ -736,6 +3488,73 @@
         "utility": 0.029,
         "authentication": 0.029,
         "service": 0.029
+      },
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 100000,
+            "rate": 0.029,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0276,
+            "discountPct": 5
+          },
+          {
+            "upTo": 4500000,
+            "rate": 0.0261,
+            "discountPct": 10
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0247,
+            "discountPct": 15
+          },
+          {
+            "upTo": 80000000,
+            "rate": 0.0232,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0218,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 300000,
+            "rate": 0.029,
+            "discountPct": 0
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.0276,
+            "discountPct": 5
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0261,
+            "discountPct": 10
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0247,
+            "discountPct": 15
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0232,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0218,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": null
       }
     },
     "Russia": {
@@ -758,6 +3577,73 @@
         "utility": 0.04,
         "authentication": 0.04,
         "service": 0.04
+      },
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 100000,
+            "rate": 0.04,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.038,
+            "discountPct": 5
+          },
+          {
+            "upTo": 4500000,
+            "rate": 0.036,
+            "discountPct": 10
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.034,
+            "discountPct": 15
+          },
+          {
+            "upTo": 80000000,
+            "rate": 0.032,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.03,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 300000,
+            "rate": 0.04,
+            "discountPct": 0
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.038,
+            "discountPct": 5
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.036,
+            "discountPct": 10
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.034,
+            "discountPct": 15
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.032,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.03,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": null
       }
     },
     "Saudi Arabia": {
@@ -773,7 +3659,105 @@
         "authentication": 0.0107,
         "service": 0.0107
       },
-      "authInternational": 0.0598
+      "authInternational": 0.0598,
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 100000,
+            "rate": 0.0107,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0102,
+            "discountPct": 5
+          },
+          {
+            "upTo": 4500000,
+            "rate": 0.0096,
+            "discountPct": 10
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0091,
+            "discountPct": 15
+          },
+          {
+            "upTo": 80000000,
+            "rate": 0.0086,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.008,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 300000,
+            "rate": 0.0107,
+            "discountPct": 0
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.0102,
+            "discountPct": 5
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0096,
+            "discountPct": 10
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0091,
+            "discountPct": 15
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0086,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.008,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": [
+          {
+            "upTo": 300000,
+            "rate": 0.0598,
+            "discountPct": 0
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.0568,
+            "discountPct": 5
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0538,
+            "discountPct": 10
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0508,
+            "discountPct": 15
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0478,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0449,
+            "discountPct": 25
+          }
+        ]
+      }
     },
     "Singapore": {
       "countries": [
@@ -787,6 +3771,73 @@
         "utility": 0.016,
         "authentication": 0.016,
         "service": 0.016
+      },
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 150000,
+            "rate": 0.016,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0152,
+            "discountPct": 5
+          },
+          {
+            "upTo": 4000000,
+            "rate": 0.0144,
+            "discountPct": 10
+          },
+          {
+            "upTo": 25000000,
+            "rate": 0.0136,
+            "discountPct": 15
+          },
+          {
+            "upTo": 50000000,
+            "rate": 0.0128,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.012,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 100000,
+            "rate": 0.016,
+            "discountPct": 0
+          },
+          {
+            "upTo": 300000,
+            "rate": 0.0152,
+            "discountPct": 5
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0144,
+            "discountPct": 10
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0136,
+            "discountPct": 15
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0128,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.012,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": null
       }
     },
     "South Africa": {
@@ -802,7 +3853,105 @@
         "authentication": 0.0095,
         "service": 0.0095
       },
-      "authInternational": 0.02
+      "authInternational": 0.02,
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 100000,
+            "rate": 0.0095,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.009,
+            "discountPct": 5
+          },
+          {
+            "upTo": 4500000,
+            "rate": 0.0086,
+            "discountPct": 10
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0081,
+            "discountPct": 15
+          },
+          {
+            "upTo": 80000000,
+            "rate": 0.0076,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0071,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 300000,
+            "rate": 0.0095,
+            "discountPct": 0
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.009,
+            "discountPct": 5
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0086,
+            "discountPct": 10
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0081,
+            "discountPct": 15
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0076,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0071,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": [
+          {
+            "upTo": 300000,
+            "rate": 0.02,
+            "discountPct": 0
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.019,
+            "discountPct": 5
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.018,
+            "discountPct": 10
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.017,
+            "discountPct": 15
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.016,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.015,
+            "discountPct": 25
+          }
+        ]
+      }
     },
     "Spain": {
       "countries": [
@@ -816,6 +3965,73 @@
         "utility": 0.02,
         "authentication": 0.02,
         "service": 0.02
+      },
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 100000,
+            "rate": 0.02,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.019,
+            "discountPct": 5
+          },
+          {
+            "upTo": 4500000,
+            "rate": 0.018,
+            "discountPct": 10
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.017,
+            "discountPct": 15
+          },
+          {
+            "upTo": 80000000,
+            "rate": 0.016,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.015,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 300000,
+            "rate": 0.02,
+            "discountPct": 0
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.019,
+            "discountPct": 5
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.018,
+            "discountPct": 10
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.017,
+            "discountPct": 15
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.016,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.015,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": null
       }
     },
     "Sri Lanka": {
@@ -831,7 +4047,105 @@
         "authentication": 0.002,
         "service": 0.002
       },
-      "authInternational": 0.144
+      "authInternational": 0.144,
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 150000,
+            "rate": 0.002,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0019,
+            "discountPct": 5
+          },
+          {
+            "upTo": 4000000,
+            "rate": 0.0018,
+            "discountPct": 10
+          },
+          {
+            "upTo": 25000000,
+            "rate": 0.0017,
+            "discountPct": 15
+          },
+          {
+            "upTo": 50000000,
+            "rate": 0.0016,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0015,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 100000,
+            "rate": 0.002,
+            "discountPct": 0
+          },
+          {
+            "upTo": 300000,
+            "rate": 0.0019,
+            "discountPct": 5
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0018,
+            "discountPct": 10
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0017,
+            "discountPct": 15
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0016,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0015,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": [
+          {
+            "upTo": 100000,
+            "rate": 0.144,
+            "discountPct": 0
+          },
+          {
+            "upTo": 300000,
+            "rate": 0.1368,
+            "discountPct": 5
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.1296,
+            "discountPct": 10
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.1224,
+            "discountPct": 15
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.1152,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.108,
+            "discountPct": 25
+          }
+        ]
+      }
     },
     "Turkey": {
       "countries": [
@@ -845,6 +4159,73 @@
         "utility": 0.0009,
         "authentication": 0.0009,
         "service": 0.0009
+      },
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 100000,
+            "rate": 0.0009,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0009,
+            "discountPct": 5
+          },
+          {
+            "upTo": 4500000,
+            "rate": 0.0008,
+            "discountPct": 10
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0008,
+            "discountPct": 15
+          },
+          {
+            "upTo": 80000000,
+            "rate": 0.0007,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0007,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 300000,
+            "rate": 0.0009,
+            "discountPct": 0
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.0009,
+            "discountPct": 5
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0008,
+            "discountPct": 10
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0008,
+            "discountPct": 15
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0007,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0007,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": null
       }
     },
     "Ukraine": {
@@ -860,7 +4241,105 @@
         "authentication": 0.0298,
         "service": 0.0298
       },
-      "authInternational": 0.0746
+      "authInternational": 0.0746,
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 100000,
+            "rate": 0.0298,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0283,
+            "discountPct": 5
+          },
+          {
+            "upTo": 4500000,
+            "rate": 0.0268,
+            "discountPct": 10
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0253,
+            "discountPct": 15
+          },
+          {
+            "upTo": 80000000,
+            "rate": 0.0238,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0224,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 300000,
+            "rate": 0.0298,
+            "discountPct": 0
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.0283,
+            "discountPct": 5
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0268,
+            "discountPct": 10
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0253,
+            "discountPct": 15
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0238,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0224,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": [
+          {
+            "upTo": 300000,
+            "rate": 0.0746,
+            "discountPct": 0
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.0709,
+            "discountPct": 5
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0671,
+            "discountPct": 10
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0634,
+            "discountPct": 15
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0597,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.056,
+            "discountPct": 25
+          }
+        ]
+      }
     },
     "United Arab Emirates": {
       "countries": [
@@ -875,7 +4354,105 @@
         "authentication": 0.0157,
         "service": 0.0157
       },
-      "authInternational": 0.051
+      "authInternational": 0.051,
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 100000,
+            "rate": 0.0157,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0149,
+            "discountPct": 5
+          },
+          {
+            "upTo": 4500000,
+            "rate": 0.0141,
+            "discountPct": 10
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0133,
+            "discountPct": 15
+          },
+          {
+            "upTo": 80000000,
+            "rate": 0.0126,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0118,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 300000,
+            "rate": 0.0157,
+            "discountPct": 0
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.0149,
+            "discountPct": 5
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0141,
+            "discountPct": 10
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0133,
+            "discountPct": 15
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0126,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0118,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": [
+          {
+            "upTo": 300000,
+            "rate": 0.051,
+            "discountPct": 0
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.0485,
+            "discountPct": 5
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0459,
+            "discountPct": 10
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0434,
+            "discountPct": 15
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0408,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0383,
+            "discountPct": 25
+          }
+        ]
+      }
     },
     "United Kingdom": {
       "countries": [
@@ -889,6 +4466,73 @@
         "utility": 0.022,
         "authentication": 0.022,
         "service": 0.022
+      },
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 100000,
+            "rate": 0.022,
+            "discountPct": 0
+          },
+          {
+            "upTo": 1000000,
+            "rate": 0.0209,
+            "discountPct": 5
+          },
+          {
+            "upTo": 4500000,
+            "rate": 0.0198,
+            "discountPct": 10
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0187,
+            "discountPct": 15
+          },
+          {
+            "upTo": 80000000,
+            "rate": 0.0176,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0165,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 300000,
+            "rate": 0.022,
+            "discountPct": 0
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.0209,
+            "discountPct": 5
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0198,
+            "discountPct": 10
+          },
+          {
+            "upTo": 20000000,
+            "rate": 0.0187,
+            "discountPct": 15
+          },
+          {
+            "upTo": 40000000,
+            "rate": 0.0176,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0165,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": null
       }
     },
     "Other": {
@@ -899,7 +4543,114 @@
         "utility": 0.0077,
         "authentication": 0.0077,
         "service": 0.0077
+      },
+      "tiers": {
+        "utility": [
+          {
+            "upTo": 80000,
+            "rate": 0.0077,
+            "discountPct": 0
+          },
+          {
+            "upTo": 750000,
+            "rate": 0.0073,
+            "discountPct": 5
+          },
+          {
+            "upTo": 2250000,
+            "rate": 0.0069,
+            "discountPct": 10
+          },
+          {
+            "upTo": 3000000,
+            "rate": 0.0065,
+            "discountPct": 15
+          },
+          {
+            "upTo": 6000000,
+            "rate": 0.0062,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0058,
+            "discountPct": 25
+          }
+        ],
+        "authentication": [
+          {
+            "upTo": 100000,
+            "rate": 0.0077,
+            "discountPct": 0
+          },
+          {
+            "upTo": 500000,
+            "rate": 0.0073,
+            "discountPct": 5
+          },
+          {
+            "upTo": 2000000,
+            "rate": 0.0069,
+            "discountPct": 10
+          },
+          {
+            "upTo": 5000000,
+            "rate": 0.0065,
+            "discountPct": 15
+          },
+          {
+            "upTo": 10000000,
+            "rate": 0.0062,
+            "discountPct": 20
+          },
+          {
+            "upTo": null,
+            "rate": 0.0058,
+            "discountPct": 25
+          }
+        ],
+        "authenticationInternational": null
       }
     }
-  }
+  },
+  "cards": [
+    {
+      "effectiveFrom": "2027-01-01",
+      "rateCard": "Meta USD list rates, effective 1 January 2027",
+      "source": "https://developers.facebook.com/docs/whatsapp/pricing (January 1, 2027 card), cross-checked with independent mirrors: https://formbeep.com/whatsapp-api-pricing/ and https://wha.tools/blog/whatsapp-api-pricing-january-2027",
+      "verifiedAt": "2026-12-30",
+      "note": "In USD only Colombia, India and Indonesia change. Tier rates for those three markets are not in this file yet, so they are priced at list rate, which is the upper bound.",
+      "markets": {
+        "Colombia": {
+          "rates": {
+            "marketing": 0.0125,
+            "utility": 0.002,
+            "authentication": 0.002,
+            "service": 0.002
+          },
+          "tiers": null
+        },
+        "India": {
+          "rates": {
+            "marketing": 0.009,
+            "utility": 0.0012,
+            "authentication": 0.0012,
+            "service": 0.0012
+          },
+          "authInternational": 0.026,
+          "tiers": null
+        },
+        "Indonesia": {
+          "rates": {
+            "marketing": 0.0327,
+            "utility": 0.0199,
+            "authentication": 0.0199,
+            "service": 0.0199
+          },
+          "authInternational": 0.1081,
+          "tiers": null
+        }
+      }
+    }
+  ]
 }

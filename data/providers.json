@@ -1,0 +1,75 @@
+{
+  "$comment": "What a Business Solution Provider charges on top of Meta's per-message rates. Edit this file when a provider changes its prices. Each modelled provider is one JSON object: a fee per outbound message, a fee per inbound message, a fee per failed message, a monthly fee per business number, and a percentage surcharge on Meta's marketing cost.",
+  "meta": {
+    "verifiedAt": "2026-12-30",
+    "note": "Provider prices change without notice and vary by plan, contract and volume. These are the public list prices read on the date above; check the provider's own page before you rely on them, and pass --provider-file with your own numbers when you have a contract."
+  },
+  "providers": {
+    "meta-direct": {
+      "name": "Meta Cloud API direct",
+      "modelled": true,
+      "perMessageOut": 0,
+      "perMessageIn": 0,
+      "perFailedMessage": 0,
+      "monthlyPerNumber": 0,
+      "marketingSurchargePct": 0,
+      "currency": "USD",
+      "source": "https://developers.facebook.com/docs/whatsapp/pricing",
+      "note": "No provider in between: Meta's per-message rates are the whole bill."
+    },
+    "twilio": {
+      "name": "Twilio",
+      "modelled": true,
+      "perMessageOut": 0.005,
+      "perMessageIn": 0.005,
+      "perFailedMessage": 0.001,
+      "monthlyPerNumber": 0,
+      "marketingSurchargePct": 0,
+      "currency": "USD",
+      "source": "https://www.twilio.com/en-us/whatsapp/pricing",
+      "note": "Twilio passes Meta's per-message fees through and adds $0.005 per message, inbound or outbound, plus $0.001 for a message that ends in status Failed. No monthly platform fee."
+    },
+    "360dialog": {
+      "name": "360dialog WhatsApp API Regular",
+      "modelled": true,
+      "perMessageOut": 0,
+      "perMessageIn": 0,
+      "perFailedMessage": 0,
+      "monthlyPerNumber": 59,
+      "marketingSurchargePct": 7,
+      "currency": "USD",
+      "source": "https://360dialog.com/pricing",
+      "note": "$59 (EUR 49) per number per month plus Meta's fees. No markup on Meta's rates, except a 7% surcharge on marketing messages sent through Cloud API."
+    },
+    "gupshup": {
+      "name": "Gupshup",
+      "modelled": true,
+      "perMessageOut": 0.001,
+      "perMessageIn": 0,
+      "perFailedMessage": 0,
+      "monthlyPerNumber": 0,
+      "marketingSurchargePct": 0,
+      "currency": "USD",
+      "source": "https://360dialog.com/blog/whatsapp-api-pricing-comparison/",
+      "note": "The $0.001 per-message figure comes from a competitor's published comparison (December 2026), not from Gupshup's own page: check it before you rely on it. Inbound is left at zero because that comparison does not state it."
+    },
+    "infobip": {
+      "name": "Infobip",
+      "modelled": false,
+      "source": "https://www.infobip.com/whatsapp-business/pricing",
+      "note": "Infobip publishes one all-in price per message by country and category rather than Meta's fee plus its own, so its bill cannot be rebuilt from a Meta rate card plus a fee."
+    },
+    "wati": {
+      "name": "Wati",
+      "modelled": false,
+      "source": "https://www.wati.io/pricing/",
+      "note": "Priced as a monthly plan that depends on contacts and seats, plus Meta's fees: there is no per-message fee to add here."
+    },
+    "respondio": {
+      "name": "respond.io",
+      "modelled": false,
+      "source": "https://respond.io/pricing",
+      "note": "Priced as a monthly plan that depends on seats and contacts, plus Meta's fees: there is no per-message fee to add here."
+    }
+  }
+}
