@@ -15,6 +15,8 @@ Node 18 or newer. No dependencies, nothing to install, no account, no API key, n
 
 <img src="https://raw.githubusercontent.com/Saferico/wa-bill/main/docs/demo.gif" alt="wa-bill explaining a month of WhatsApp usage" width="642">
 
+*The recording above was made on 0.1.0 and shows the ledger, the roll-ups and the advice, which are unchanged. The sections added since, provider fees, invoice reconciliation and what changed, are in text below.*
+
 ## The gap nobody else closes
 
 A WhatsApp bill is not Meta's rate card. It is Meta's per-message charges, plus volume-tier discounts, plus whatever the Business Solution Provider adds, plus tax, in whatever currency the account is billed in. Every calculator we read in December 2026 stops at an estimate: a volume you type in, priced at Meta's rates plus a plan fee. The person holding the invoice is left to reconcile the rest in a spreadsheet.
