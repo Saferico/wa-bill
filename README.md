@@ -3,7 +3,7 @@
 **Your WhatsApp bill, line by line.** Since 1 October 2026 Meta charges for service messages again above 1,000 a month, and for utility templates sent inside the 24-hour window. If your bill jumped and nobody can say which line did it, run this on last month's log.
 
 ```
-cd wa-bill && node bin/wa-bill.js examples/october-usage.csv
+git clone https://github.com/Saferico/wa-bill && cd wa-bill && node bin/wa-bill.js examples/october-usage.csv
 ```
 
 Node 18 or newer. No dependencies, nothing to install.

@@ -31,27 +31,11 @@ uae
 talkixa
 ```
 
-## Swap in the clone one-liner
+## Published
 
-The README opens with the line that works from a downloaded folder:
+Live at https://github.com/Saferico/wa-bill, public, MIT, topics applied.
 
-```
-cd wa-bill && node bin/wa-bill.js examples/october-usage.csv
-```
-
-Once the repository has a URL, replace it with:
-
-```
-git clone https://github.com/<org>/wa-bill && cd wa-bill && node bin/wa-bill.js examples/october-usage.csv
-```
-
-## Add the repository field to package.json
-
-```json
-"repository": { "type": "git", "url": "git+https://github.com/<org>/wa-bill.git" },
-"homepage": "https://github.com/<org>/wa-bill#readme",
-"bugs": { "url": "https://github.com/<org>/wa-bill/issues" }
-```
+The README opens with the clone one-liner, `package.json` carries `repository`, `homepage` and `bugs`, and the demo image is served from raw.githubusercontent.com so it renders on the repository page.
 
 ## npm
 
