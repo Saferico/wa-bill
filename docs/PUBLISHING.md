@@ -4,34 +4,34 @@ Nothing here is done automatically. This is the list for the day the repository 
 
 ## Repository description (the About box)
 
-> Audit a WhatsApp Business Platform bill: Meta's per-message rates and volume tiers, your BSP's fees, and the difference between the invoice you were sent and what your own webhook log explains.
+> Audit a WhatsApp Business Platform bill: Meta per-message rates and volume tiers, your BSP fees, and the difference between the invoice you were sent and what your own webhook log explains.
 
 ## Topics
 
 ```
 whatsapp
-whatsapp-cloud-api
 whatsapp-business-api
+whatsapp-cloud-api
 whatsapp-pricing
-meta
-pricing
-billing
-cost-analysis
+invoice
 invoice-reconciliation
 bill-audit
-per-message-pricing
+billing
+cost-analysis
 volume-tiers
-marketing-messages
-utility-templates
-service-messages
+per-message-pricing
+twilio
+360dialog
+bsp
 cli
 nodejs
-mena
 egypt
 saudi-arabia
 uae
-talkixa
+mena
 ```
+
+Applied on the repository on 30 December 2026, twenty topics, the maximum GitHub allows.
 
 ## Published
 
