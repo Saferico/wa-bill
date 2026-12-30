@@ -1,6 +1,6 @@
 # wa-bill
 
-**Every other WhatsApp cost tool estimates a bill you might get. This one audits the bill you already paid.**
+**The WhatsApp cost calculators we could find all estimate a bill you might get. This one audits the bill you already paid.**
 
 Your provider's invoice says **$3,889.20**. Your own webhook log explains **$3,868.17** of it. wa-bill tells you what the other **$21.03** is: the provider fees on top of Meta's rates, the tax you were charged, the volume-tier discount you should have had, the messages missing from your export, and how much of the jump since last month was your traffic rather than Meta's prices.
 
@@ -156,7 +156,7 @@ Read on 30 December 2026. All six are useful; none of them does the job of expla
 
 The pattern: they all take a volume you type in and produce a number. wa-bill takes a log you already have and a bill you already received, and produces the difference, line by line, with the reasons ranked.
 
-Four things follow from that, and none of the tools above does any of them:
+Four things follow from that. As far as their own pages show, none of the tools above does any of them:
 
 1. **It reconciles.** Invoice total, Meta line, provider line, tax, currency, and a named residual.
 2. **It prices the day, not the month.** Rate cards change on the 1st of a quarter; a bill that straddles the change is priced per message on the card in effect.
